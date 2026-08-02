@@ -33,7 +33,7 @@
 "{"             return '{';
 "}"             return '}';
 
-[ \t\n]+        ;  // skip whitespace
+[ \t\r\n]+      ;  // skip whitespace
 
 .               { printf("Unexpected character: %s\n", yytext); }
 
